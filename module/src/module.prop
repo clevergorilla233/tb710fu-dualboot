@@ -1,0 +1,6 @@
+id=unixnu_tb710fu_slotarm
+name=UniXNU TB710FU 槽位驻留
+version=v1.0-lf
+versionCode=2
+author=limingerf（原版）；LF 修复重打包：clevergorilla233
+description=安卓(B槽)开机后把活动槽指向 UEFI 槽(A槽)，使任何重启都进入 UEFI 菜单；再配合 UEFI 菜单里的"启动安卓"实现双系统自由切换。禁用后回到普通单系统行为。本包已修复 service.sh/action.sh 的 CRLF 换行符问题。
